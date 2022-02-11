@@ -1,10 +1,10 @@
 VoyageBnb, an Airbnb clone, is a platform for users to host and reserve spots for travel. 
 
 
-## 1. Spots
+## 1. Listings
 
 
-* Logged in users can view spots 
-* Logged in users can post spots via a form. 
-* Logged in users can edit their spot information.
-* Logged in users can delete their spots.
+* Logged in users can view listings uploaded by others. 
+* Logged in users can post listings via a form. 
+* Logged in users can edit their listing information.
+* Logged in users can delete their listings.
