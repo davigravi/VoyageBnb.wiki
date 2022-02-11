@@ -11,3 +11,22 @@
 | lastName       | string    | not null              |
 | createdAt      | datetime  | not null              |
 | updatedAt      | datetime  | not null              |
+
+
+## Listings
+
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | primary key, not null |
+| userId         | integer   | foreign key, not null |
+| name           | string    | not null              |
+| city           | string    |  not null             |
+| state            | string    |  not null             |
+| zipcode            | string    |  not null             |
+| description    | string    | not null              |
+| pricePerNight  | integer  | not null              |
+| url          | string   |  not null             |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+* `userId` references `Users` table
